@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'IBM Plex Sans Arabic', Arial, sans-serif;
+  color: #102d42;
+  background: #fbfaf7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+* { box-sizing: border-box; }
+
+.hero-image {
+  background-image: url('/images/654441682_1253049250245118_5669825586311347252_n.jpg');
+  background-size: cover;
+  background-position: center;
+  animation: heroZoom 16s ease-out both;
+}
+
+@keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+
+@layer components {
+  .nav-link { position: relative; transition: color .2s ease; }
+  .nav-link::after { content: ''; position: absolute; right: 0; bottom: -8px; width: 0; height: 2px; background: #ff9b70; transition: width .2s ease; }
+  .nav-link:hover { color: #fff; }
+  .nav-link:hover::after { width: 18px; }
+  .section-kicker { color: #0f6a83; font-size: .72rem; font-weight: 800; letter-spacing: .13em; }
+  .section-title { color: #102d42; font-size: clamp(2rem, 4vw, 3.35rem); font-weight: 900; line-height: 1.25; letter-spacing: -.04em; }
+  .section-title span { color: #0f6a83; }
+  .feature-icon { display: flex; width: 44px; height: 44px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 14px; background: #e2f1ef; color: #0f6a83; }
+  .contact-row { display: flex; align-items: center; gap: 14px; border-bottom: 1px solid #dfe9e6; padding-bottom: 18px; transition: transform .2s ease; }
+  .contact-row:hover { transform: translateX(-5px); }
+  .contact-row small { display: block; color: #84959d; font-size: .7rem; }
+  .contact-row strong { display: block; margin-top: 4px; font-size: .85rem; }
+  .contact-icon { display: flex; height: 42px; width: 42px; align-items: center; justify-content: center; border-radius: 13px; background: white; color: #0f6a83; }
+}
+
+.logo-frame img { object-position: center; }
+
+@media (max-width: 640px) {
+  .hero-section { min-height: 680px; }
+  .hero-image { background-position: 62% center; }
+}
