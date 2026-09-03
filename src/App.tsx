@@ -184,6 +184,89 @@ const menuCategories: MenuCategory[] = [
   },
 ];
 
+const menuTranslations: Record<string, string> = {
+  الشوربات: 'Soups',
+  'شوربة جمبري': 'Shrimp soup',
+  'شوربة سي فود بالكريما': 'Creamy seafood soup',
+  'شوربة سي فود بدون كريما': 'Seafood soup without cream',
+  'مقبلات باردة وسلطات': 'Cold appetizers & salads',
+  حمص: 'Hummus',
+  متبل: 'Moutabal',
+  'بابا غنوج': 'Baba ghanoush',
+  طحينية: 'Tahini',
+  بقدونسية: 'Parsley salad',
+  'كبس مشكل': 'Mixed pickles',
+  محمرة: 'Muhammara',
+  تبولة: 'Tabbouleh',
+  فتوش: 'Fattoush',
+  'سلطة جرجير': 'Arugula salad',
+  'سلطة يونانية': 'Greek salad',
+  'سلطة جرجير بالأناناس': 'Arugula & pineapple salad',
+  'سلطة عربية': 'Arabic salad',
+  'سلطة حارة تركية': 'Turkish spicy salad',
+  'مقبلات ساخنة': 'Hot appetizers',
+  'كبة مقلية': 'Fried kibbeh',
+  'بطاطا حارة': 'Spicy potatoes',
+  'بطاطا مقلية': 'French fries',
+  'بطاطا ويدجز': 'Potato wedges',
+  يلنجي: 'Yalanji',
+  'سلطات بحرية': 'Seafood salads',
+  'سلطة سي فود': 'Seafood salad',
+  'سلطة كالماري': 'Calamari salad',
+  'سلطة جمبري': 'Shrimp salad',
+  'سلطة جمبري أفوكادو': 'Shrimp avocado salad',
+  'سلطة كراب': 'Crab salad',
+  'سلطة سيزر جمبري': 'Shrimp Caesar salad',
+  'أكلاتنا الخاصة': 'Our specialties',
+  'صاجية الزورق': 'Al-Zawraq sajiyah',
+  'برغر الزورق': 'Al-Zawraq burger',
+  فتوتشيني: 'Fettuccine',
+  مقرمشات: 'Crunchy seafood',
+  'فتة جمبري': 'Shrimp fatteh',
+  'طواجن حمرا / كريما': 'Red sauce / cream casseroles',
+  'طاجن فيلية (كريما / صلصة)': 'Fillet casserole (cream / sauce)',
+  'طاجن جمبري (كريما / صلصة)': 'Shrimp casserole (cream / sauce)',
+  'طاجن كالماري (الصلصة الحارة)': 'Calamari casserole (spicy sauce)',
+  'طاجن مشكل سي فود': 'Mixed seafood casserole',
+  الأرز: 'Rice',
+  'أرز صيادية': 'Sayadieh rice',
+  'أرز بحري': 'Seafood rice',
+  بايلا: 'Paella',
+  'السطل البحري': 'Seafood bucket',
+  'سطل بحري بالكريما': 'Creamy seafood bucket',
+  'سطل بحري بالثوم والليمون': 'Seafood bucket with garlic & lemon',
+  'سطل بحري مع صوص أحمر (حار / عادي)': 'Seafood bucket with red sauce (spicy / regular)',
+  الوجبات: 'Meals',
+  'كالماري مقلي / بانية (300 غم)': 'Fried / breaded calamari (300 g)',
+  'جمبري مقلي / بانية / مشوي (300 غم)': 'Fried / breaded / grilled shrimp (300 g)',
+  'فيلية مشوي / مقلي / بالأعشاب والخضار (300 غم)': 'Grilled / fried fillet with herbs & vegetables (300 g)',
+  'وجبة دنيس مقلي / مشوي': 'Fried / grilled sea bream meal',
+  'وجبة سالمون (300 غم)': 'Salmon meal (300 g)',
+  'وجبات متنوعة حسب الوزن': 'Weight-based meals',
+  الفيلية: 'Fillet',
+  'الأسماك': 'Fish',
+  كالماري: 'Calamari',
+  جمبري: 'Shrimp',
+  'داينمت شرم': 'Dynamite shrimp',
+  المحار: 'Oysters',
+  المشروبات: 'Drinks',
+  'ليمون ونعنع': 'Lemon & mint',
+  برتقال: 'Orange juice',
+  'قهوة تركية': 'Turkish coffee',
+  شاي: 'Tea',
+  'مشروبات غازية': 'Soft drinks',
+  'مياه معدنية صغيرة': 'Small mineral water',
+  'حسب الحجم': 'By size',
+  'حسب الوزن / حجز مسبق / حسب الطلب': 'By weight / advance booking / upon request',
+  'فيلية مقلي، فيلية مشوي، فيلية مطفى بالثوم والليمون، فش اند شيبس، بطحينية، بالكريمة والفطر': 'Fried fillet, grilled fillet, fillet with garlic & lemon, fish & chips, tahini, cream & mushrooms',
+  'سمك مشوي، سمك مقلي، سمك بالفرن': 'Grilled fish, fried fish, oven-baked fish',
+  'كالماري مقلي، كالماري مشوي، كالماري محشي، مطفى بالثوم والليمون': 'Fried calamari, grilled calamari, stuffed calamari, garlic & lemon calamari',
+  'جمبري مشوي، مقلي، بالثوم والليمون، ديناميت، طمبورة، بالكريمة والفطر': 'Grilled shrimp, fried shrimp, garlic & lemon, dynamite, tambora, cream & mushrooms',
+  'محار مشوي، مطفى بالثوم والليمون، بالجبنة': 'Grilled oysters, garlic & lemon, with cheese',
+};
+
+const menuLabel = (value: string, isEnglish: boolean) => (isEnglish ? menuTranslations[value] ?? value : value);
+
 function App() {
   const [isEnglish, setIsEnglish] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -204,7 +287,7 @@ function App() {
     <div dir={isEnglish ? 'ltr' : 'rtl'} className="min-h-screen overflow-hidden bg-[#fbfaf7] text-[#102d42]">
       <header className="absolute inset-x-0 top-0 z-50">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8">
-          <a href="#home" className="flex items-center gap-3" aria-label={t('العودة للرئيسية', 'Back to home')}><div className="logo-frame flex h-14 w-20 items-center justify-center overflow-hidden rounded-2xl bg-white px-1 shadow-lg ring-2 ring-white/30"><img src={logoPath} alt={t('شعار مطعم الزورق', 'Al-Zawraq logo')} className="h-full w-full object-contain" /></div><div className="hidden text-white sm:block"><span className="block text-lg font-black leading-none">الزورق</span><span className="mt-1 block text-[10px] font-semibold tracking-[0.16em] text-cyan-100">SEAFOOD</span></div></a>
+          <a href="#home" className="flex items-center gap-3" aria-label={t('العودة للرئيسية', 'Back to home')}><div className="logo-frame flex h-14 w-20 items-center justify-center overflow-hidden rounded-2xl bg-white px-1 shadow-lg ring-2 ring-white/30"><img src={logoPath} alt={t('شعار مطعم الزورق', 'Al-Zawraq logo')} className="h-full w-full object-contain" /></div><div className="hidden text-white sm:block"><span className="block text-base font-black leading-tight">{t('مطعم الزورق للمأكولات البحرية', 'Al-Zawraq Seafood Restaurant')}</span><span className="mt-1 block text-[10px] font-semibold tracking-[0.16em] text-cyan-100">SEAFOOD</span></div></a>
           <nav className="hidden items-center gap-7 text-sm font-semibold text-white/90 lg:flex">{navigation.map((item) => <a key={item.href} href={item.href} className="nav-link">{t(item.ar, item.en)}</a>)}</nav>
           <div className="flex items-center gap-2"><button type="button" onClick={() => setIsEnglish((value) => !value)} className="rounded-full border border-white/30 px-4 py-2 text-xs font-bold text-white transition hover:bg-white/15">{isEnglish ? 'العربية' : 'English'}</button><a href={`tel:${phone}`} className="hidden items-center gap-2 rounded-full bg-[#f47c4d] px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#ff8e60] sm:flex"><Phone size={16} /> {t('اتصل بنا', 'Call us')}</a><button type="button" onClick={() => setIsMenuOpen((open) => !open)} aria-label={t('فتح القائمة', 'Open menu')} className="rounded-full border border-white/30 p-3 text-white lg:hidden">{isMenuOpen ? <X size={21} /> : <MenuIcon size={21} />}</button></div>
         </div>
@@ -216,14 +299,14 @@ function App() {
 
         <section id="story" className="bg-[#fbfaf7] py-24 md:py-32"><div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-[.85fr_1.15fr] lg:px-8"><div className="relative mx-auto w-full max-w-md lg:mx-0"><div className="absolute -right-5 -top-5 h-full w-full rounded-[2rem] border border-[#d3e3e5]" /><img src={dishImages[0]} alt={t('طبق من مطبخ الزورق', 'A dish from Al-Zawraq kitchen')} className="relative h-[380px] w-full rounded-[2rem] object-cover shadow-xl md:h-[460px]" /><div className="absolute -bottom-7 -left-5 rounded-2xl bg-[#0f6a83] px-6 py-5 text-white shadow-xl"><p className="text-2xl font-black">{t('على طريقتك', 'Your way')}</p><p className="mt-1 text-xs text-cyan-100">{t('طعم يستحق التجربة', 'A taste worth trying')}</p></div></div><div><p className="section-kicker">{t('قصتنا مع البحر', 'Our story')}</p><h2 className="section-title mt-4 max-w-xl">{t('خبرة تُحضرها،', 'Experience prepared')}<br /><span>{t('ونكهة تتذكرها.', 'for a taste you remember.')}</span></h2><p className="mt-6 max-w-xl text-[15px] font-bold leading-8 text-[#0f6a83]">{t('طعم البحر الأصيل بأيدي خبراء المأكولات البحرية', 'Authentic seafood flavor crafted by seafood experts')}</p><div className="mt-9 grid gap-5 sm:grid-cols-2"><div className="flex gap-4"><span className="feature-icon"><Fish size={20} /></span><div><h3 className="font-extrabold">{t('سمك طازج', 'Fresh fish')}</h3><p className="mt-1 text-xs leading-6 text-[#728490]">{t('اختيار يومي بعناية.', 'Carefully selected daily.')}</p></div></div><div className="flex gap-4"><span className="feature-icon"><Utensils size={20} /></span><div><h3 className="font-extrabold">{t('وصفات أصيلة', 'Authentic recipes')}</h3><p className="mt-1 text-xs leading-6 text-[#728490]">{t('مشوي أو مقلي أو بالفرن.', 'Grilled, fried, or baked.')}</p></div></div></div></div></div></section>
 
-        <section id="menu" className="bg-[#f1f6f5] py-24 md:py-32"><div className="mx-auto max-w-7xl px-5 lg:px-8"><div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end"><div><p className="section-kicker">{t('قائمة الزورق', 'Al-Zawraq menu')}</p><h2 className="section-title mt-4">{t('اختيارات تفتح النفس.', 'Something for every craving.')}</h2><p className="mt-4 max-w-xl text-sm leading-7 text-[#71838b]">{t('تصفح قائمتنا واختر ما يناسبك من أطباق البحر الطازجة، مع أسعار واضحة للصالة والسفري.', 'Explore fresh seafood favorites with clear dine-in and takeaway prices.')}</p></div><div className="rounded-2xl border border-[#cfe1dd] bg-white px-5 py-4 text-xs leading-6 text-[#627781]"><strong className="block text-[#102d42]">{t('الوجبات تشمل', 'Meals include')}</strong>{t('صحن أرز صغير + سلطة بقدونسية أو طحينية', 'Small rice plate + parsley salad or tahini')}</div></div><div className="mt-12 grid gap-8 lg:grid-cols-[220px_1fr]"><aside className="flex gap-2 overflow-x-auto pb-2 lg:block lg:space-y-2 lg:overflow-visible">{menuCategories.map((category) => <button key={category.id} type="button" onClick={() => setActiveCategory(category.id)} className={`whitespace-nowrap rounded-2xl px-4 py-3 text-right text-xs font-bold transition lg:block lg:w-full ${activeCategory === category.id ? 'bg-[#102d42] text-white shadow-lg' : 'bg-white text-[#687d89] hover:bg-[#dfeceb]'}`}>{category.name}</button>)}</aside><div className="overflow-hidden rounded-[2rem] bg-white shadow-[0_16px_50px_rgba(16,45,66,.08)]"><div className="grid grid-cols-[1fr_90px_90px] gap-3 border-b border-[#e1ebe7] bg-[#e8f2ef] px-4 py-4 text-[11px] font-black text-[#0f6a83] sm:grid-cols-[1fr_120px_120px] sm:px-6"><span>{activeMenu.name}</span><span className="text-center">{t('الصالة', 'Dine-in')}<small className="mt-1 block font-normal text-[#819198]">د.أ</small></span><span className="text-center">{t('السفري', 'Takeaway')}<small className="mt-1 block font-normal text-[#819198]">د.أ</small></span></div>{activeMenu.items.map((item, index) => <div key={item.name} className={`grid grid-cols-[1fr_90px_90px] gap-3 px-4 py-5 sm:grid-cols-[1fr_120px_120px] sm:px-6 ${index % 2 ? 'bg-[#fcfdfc]' : ''}`}><div><h3 className="text-sm font-extrabold text-[#102d42]">{item.name}</h3>{item.note && <p className="mt-1 text-xs leading-6 text-[#7e8f95]">{item.note}</p>}</div><span className="self-center text-center text-sm font-black text-[#f47c4d]">{item.hall ?? '—'}</span><span className="self-center text-center text-sm font-black text-[#f47c4d]">{item.takeaway ?? (item.hall ? '—' : 'حسب الطلب')}</span></div>)}</div></div></div></section>
+        <section id="menu" className="bg-[#f1f6f5] py-24 md:py-32"><div className="mx-auto max-w-7xl px-5 lg:px-8"><div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end"><div><p className="section-kicker">{t('قائمة الزورق', 'Al-Zawraq menu')}</p><h2 className="section-title mt-4">{t('اختيارات تفتح النفس.', 'Something for every craving.')}</h2><p className="mt-4 max-w-xl text-sm leading-7 text-[#71838b]">{t('تصفح قائمتنا واختر ما يناسبك من أطباق البحر الطازجة، مع أسعار واضحة للصالة والسفري.', 'Explore fresh seafood favorites with clear dine-in and takeaway prices.')}</p></div><div className="rounded-2xl border border-[#cfe1dd] bg-white px-5 py-4 text-xs leading-6 text-[#627781]"><strong className="block text-[#102d42]">{t('الوجبات تشمل', 'Meals include')}</strong>{t('صحن أرز صغير + سلطة بقدونسية أو طحينية', 'Small rice plate + parsley salad or tahini')}</div></div><div className="mt-12 grid gap-8 lg:grid-cols-[220px_1fr]"><aside className="flex gap-2 overflow-x-auto pb-2 lg:block lg:space-y-2 lg:overflow-visible">{menuCategories.map((category) => <button key={category.id} type="button" onClick={() => setActiveCategory(category.id)} className={`whitespace-nowrap rounded-2xl px-4 py-3 text-right text-xs font-bold transition lg:block lg:w-full ${activeCategory === category.id ? 'bg-[#102d42] text-white shadow-lg' : 'bg-white text-[#687d89] hover:bg-[#dfeceb]'}`}>{menuLabel(category.name, isEnglish)}</button>)}</aside><div className="overflow-hidden rounded-[2rem] bg-white shadow-[0_16px_50px_rgba(16,45,66,.08)]"><div className="grid grid-cols-[1fr_90px_90px] gap-3 border-b border-[#e1ebe7] bg-[#e8f2ef] px-4 py-4 text-[11px] font-black text-[#0f6a83] sm:grid-cols-[1fr_120px_120px] sm:px-6"><span>{menuLabel(activeMenu.name, isEnglish)}</span><span className="text-center">{t('الصالة', 'Dine-in')}<small className="mt-1 block font-normal text-[#819198]">{t('د.أ', 'JD')}</small></span><span className="text-center">{t('السفري', 'Takeaway')}<small className="mt-1 block font-normal text-[#819198]">{t('د.أ', 'JD')}</small></span></div>{activeMenu.items.map((item, index) => <div key={item.name} className={`grid grid-cols-[1fr_90px_90px] gap-3 px-4 py-5 sm:grid-cols-[1fr_120px_120px] sm:px-6 ${index % 2 ? 'bg-[#fcfdfc]' : ''}`}><div><h3 className="text-sm font-extrabold text-[#102d42]">{menuLabel(item.name, isEnglish)}</h3>{item.note && <p className="mt-1 text-xs leading-6 text-[#7e8f95]">{menuLabel(item.note, isEnglish)}</p>}</div><span className="self-center text-center text-sm font-black text-[#f47c4d]">{item.hall ?? '—'}</span><span className="self-center text-center text-sm font-black text-[#f47c4d]">{item.takeaway ?? (item.hall ? '—' : t('حسب الطلب', 'Upon request'))}</span></div>)}</div></div></div></section>
 
         <section id="kitchen" className="bg-[#102d42] py-24 text-white md:py-32"><div className="mx-auto max-w-7xl px-5 lg:px-8"><div className="flex flex-col items-center text-center"><p className="text-xs font-bold tracking-widest text-cyan-200">{t('من مطبخنا', 'FROM OUR KITCHEN')}</p><h2 className="mt-4 text-4xl font-black">{t('صور من أطباقنا.', 'A look at our dishes.')}</h2><p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">{t('نحضّر كل طبق بعناية ليصل إليكم ساخناً، طازجاً، وبالنكهة التي تحبونها.', 'Every dish is prepared with care to arrive fresh, hot, and full of flavor.')}</p></div><div className="mt-12 grid gap-5 sm:grid-cols-2 md:grid-cols-4">{dishImages.map((image, index) => <div key={image} className={`group overflow-hidden rounded-[2rem] ${index % 4 === 1 ? 'md:-translate-y-6' : ''}`}><img src={image} alt={`${t('طبق من مطبخ الزورق', 'Dish from Al-Zawraq kitchen')} ${index + 1}`} className="h-64 w-full object-cover transition duration-700 group-hover:scale-105" /></div>)}</div></div></section>
 
         <section id="contact" className="bg-[#fbfaf7] py-24 md:py-32"><div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[1fr_1.1fr] lg:px-8"><div><p className="section-kicker">{t('ننتظركم', 'Visit us')}</p><h2 className="section-title mt-4">{t('زورونا في الكرك.', 'Come visit us in Karak.')}</h2><p className="mt-6 max-w-md text-sm leading-8 text-[#6f8089]">{t('أهلاً بكم يومياً لتعيشوا تجربة بحرية مختلفة. للحجز أو الطلب، تواصلوا معنا مباشرة.', 'Welcome every day for a special seafood experience. Contact us directly for bookings or orders.')}</p><div className="mt-9 space-y-5"><a href={mapLink} target="_blank" rel="noreferrer" className="contact-row"><span className="contact-icon"><MapPin size={19} /></span><span><small>{t('العنوان', 'Address')}</small><strong>{t('الكرك، مثلث الثنية، بجانب بنك القاهرة عمان', 'Al-Karak, Al-Thuneya Triangle, next to Cairo Amman Bank')}</strong></span><ArrowLeft size={16} className="mr-auto text-[#9aaab0]" /></a><a href={`tel:${phone}`} className="contact-row"><span className="contact-icon"><Phone size={19} /></span><span><small>{t('اتصل بنا', 'Call us')}</small><strong dir="ltr">0799663077</strong></span><ArrowLeft size={16} className="mr-auto text-[#9aaab0]" /></a><div className="contact-row"><span className="contact-icon"><Clock3 size={19} /></span><span><small>{t('ساعات العمل', 'Opening hours')}</small><strong>{t('يومياً من الساعة 9:30 صباحاً', 'Daily from 9:30 AM')}</strong></span></div></div><div className="mt-9 flex flex-wrap gap-3"><a href={whatsappLink} target="_blank" rel="noreferrer" className="flex items-center gap-2 rounded-full bg-[#1a9b75] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#148462]"><MessageCircle size={16} /> WhatsApp</a><a href={facebookLink} target="_blank" rel="noreferrer" className="flex items-center gap-2 rounded-full bg-[#1877f2] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#0e65d0]"><Facebook size={16} /> Facebook</a><a href="https://www.instagram.com/Alzawraq.karak" target="_blank" rel="noreferrer" className="flex items-center gap-2 rounded-full border border-[#ccd9d7] bg-white px-5 py-3 text-xs font-bold text-[#102d42] transition hover:border-[#102d42]"><Instagram size={16} /> Instagram</a></div></div><div className="min-h-[410px] overflow-hidden rounded-[2rem] border-8 border-white bg-[#d6e7e8] shadow-xl"><iframe title={t('موقع مطعم الزورق في الكرك', 'Al-Zawraq location in Karak')} src="https://www.google.com/maps?q=Al-Zawraq+Seafood+Karak+Jordan&output=embed" className="h-full min-h-[394px] w-full border-0 grayscale-[.25]" loading="lazy" /></div></div></section>
       </main>
 
-      <footer className="bg-[#0b2638] py-10 text-white"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-5 md:flex-row md:px-8"><div className="flex items-center gap-3"><div className="logo-frame flex h-12 w-20 items-center justify-center overflow-hidden rounded-xl bg-white px-1"><img src={logoPath} alt={t('شعار مطعم الزورق', 'Al-Zawraq logo')} className="h-full w-full object-contain" /></div><div><p className="font-black">مطعم الزورق</p><p className="mt-1 text-[10px] text-cyan-100/70">{t('للمأكولات البحرية والأسماك الطازجة', 'Seafood & fresh fish')}</p></div></div><div className="flex items-center gap-4 text-slate-300"><a href={facebookLink} target="_blank" rel="noreferrer" aria-label="Facebook" className="transition hover:text-white"><Facebook size={19} /></a><a href="https://www.instagram.com/Alzawraq.karak" target="_blank" rel="noreferrer" aria-label="Instagram" className="transition hover:text-white"><Instagram size={19} /></a><a href={whatsappLink} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="transition hover:text-white"><MessageCircle size={19} /></a></div><p className="text-[11px] text-slate-400">© 2024 Al-Zawraq. {t('جميع الحقوق محفوظة.', 'All rights reserved.')}</p></div></footer>
+      <footer className="bg-[#0b2638] py-10 text-white"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-5 md:flex-row md:px-8"><div className="flex items-center gap-3"><div className="logo-frame flex h-12 w-20 items-center justify-center overflow-hidden rounded-xl bg-white px-1"><img src={logoPath} alt={t('شعار مطعم الزورق', 'Al-Zawraq logo')} className="h-full w-full object-contain" /></div><div><p className="font-black">{t('مطعم الزورق للمأكولات البحرية', 'Al-Zawraq Seafood Restaurant')}</p><p className="mt-1 text-[10px] text-cyan-100/70">{t('للمأكولات البحرية والأسماك الطازجة', 'Seafood & fresh fish')}</p></div></div><div className="flex items-center gap-4 text-slate-300"><a href={facebookLink} target="_blank" rel="noreferrer" aria-label="Facebook" className="transition hover:text-white"><Facebook size={19} /></a><a href="https://www.instagram.com/Alzawraq.karak" target="_blank" rel="noreferrer" aria-label="Instagram" className="transition hover:text-white"><Instagram size={19} /></a><a href={whatsappLink} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="transition hover:text-white"><MessageCircle size={19} /></a></div><p className="text-[11px] text-slate-400">© 2024 Al-Zawraq. {t('جميع الحقوق محفوظة.', 'All rights reserved.')}</p></div></footer>
       <a href={whatsappLink} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="fixed bottom-5 left-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#1a9b75] text-white shadow-xl shadow-[#1a9b75]/30 transition hover:scale-110"><MessageCircle size={25} /></a>
     </div>
   );
